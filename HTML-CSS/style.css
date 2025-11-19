@@ -1,0 +1,78 @@
+/* Basic body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center; /* Added to center your main title */
+}
+
+/* Container for the product cards */
+.product-container {
+    /* This helps center the inline-block cards */
+    text-align: center;
+}
+
+/* Step 4 & 6: Styling for each product box (card) */
+.product-card {
+    /* Step 3: Show multiple boxes in one row */
+    display: inline-block;
+    
+    /* Step 4: Styling */
+    width: 300px; /* Added a width for consistency */
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin: 15px;
+    
+    /* Step 6: Align content inside the box */
+    text-align: center;
+
+    /* Added for smoother transitions and better alignment */
+    vertical-align: top;
+    transition: outline 0.2s ease, outline-offset 0.2s ease;
+}
+
+/* Step 5: Hover outline effect */
+.product-card:hover {
+    outline: 3px solid #007bff;
+    outline-offset: 5px; /* Pushes the outline away from the border */
+}
+
+/* Step 2: Styling the elements inside the card */
+.product-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.product-card h2 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+.product-card .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0;
+}
+
+.product-card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.product-card a:hover {
+    background-color: #0056b3;
+}
